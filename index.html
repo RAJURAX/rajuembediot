@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAJU EMBED IOT – Project Request</title>
+<meta name="description" content="Request your IoT / Embedded final-year project prototype from RAJU EMBED IOT.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+  :root{
+    --bg:#f4f7fb; --card:#ffffff; --text:#0f172a; --muted:#64748b; --border:#dbe3ee;
+    --accent:#0ea5a4; --accent2:#2563eb; --focus:rgba(37,99,235,.18);
+    --error:#dc2626; --wa:#25d366; --chip:#eef6ff;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0b1220; --card:#121a2b; --text:#e5edf7; --muted:#94a3b8; --border:#243149;
+      --focus:rgba(14,165,164,.25); --chip:#17233a;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5}
+  .hero{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:28px 16px 64px}
+  .hero-in{max-width:760px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand img{width:48px;height:48px;border-radius:12px;box-shadow:0 0 0 2px rgba(255,255,255,.35)}
+  .brand b{font-size:1.35rem;letter-spacing:.5px}
+  .brand small{display:block;opacity:.85;font-size:.85rem}
+  .hero h1{margin:22px 0 6px;font-size:1.6rem;line-height:1.25}
+  .hero p{margin:0;opacity:.9}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .tags span{background:rgba(255,255,255,.16);padding:4px 10px;border-radius:999px;font-size:.8rem}
+  main{max-width:760px;margin:-40px auto 40px;padding:0 16px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px;margin-bottom:16px;
+    box-shadow:0 6px 24px rgba(15,23,42,.06)}
+  .card h2{margin:0 0 14px;font-size:1.05rem;display:flex;align-items:center;gap:8px}
+  .card h2 .n{background:var(--accent);color:#fff;width:24px;height:24px;border-radius:50%;
+    display:inline-grid;place-items:center;font-size:.8rem}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .full{grid-column:1/-1}
+  @media (max-width:600px){.grid{grid-template-columns:1fr}}
+  label.f{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px}
+  .req{color:var(--error)}
+  input,select,textarea{width:100%;padding:11px 12px;border:1px solid var(--border);border-radius:10px;
+    background:var(--card);color:var(--text);font:inherit;font-size:.95rem}
+  textarea{min-height:110px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent2);box-shadow:0 0 0 4px var(--focus)}
+  .hint{color:var(--muted);font-size:.8rem;margin-top:4px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chips label{display:flex;align-items:center;gap:6px;background:var(--chip);border:1px solid var(--border);
+    padding:7px 12px;border-radius:999px;font-size:.88rem;cursor:pointer}
+  .chips input{width:auto;margin:0;accent-color:var(--accent)}
+  .err{display:none;color:var(--error);font-size:.8rem;margin-top:4px}
+  .invalid input,.invalid select,.invalid textarea{border-color:var(--error)}
+  .invalid .err{display:block}
+  .hp{position:absolute;left:-9999px}
+  .btn{width:100%;border:0;border-radius:12px;padding:15px;font-size:1rem;font-weight:700;cursor:pointer;color:#fff;
+    background:linear-gradient(135deg,var(--accent),var(--accent2))}
+  .btn:disabled{opacity:.6;cursor:wait}
+  .btn.wa{background:var(--wa);display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none}
+  .note{color:var(--muted);font-size:.82rem;text-align:center;margin-top:10px}
+  #done{display:none;text-align:center}
+  #done .ok{width:64px;height:64px;border-radius:50%;background:var(--accent);color:#fff;font-size:2rem;
+    display:grid;place-items:center;margin:4px auto 12px}
+  #mailStatus{font-size:.88rem;color:var(--muted);margin:6px 0 18px}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:0 16px 30px}
+  footer a{color:var(--accent2)}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="brand">
+      <img src="logo.svg" alt="RAJU EMBED IOT logo">
+      <div><b>RAJU EMBED IOT</b><small>IoT &amp; Embedded Project Prototypes</small></div>
+    </div>
+    <h1>Request Your Project Prototype</h1>
+    <p>Share your idea and requirements. We'll get back to you on WhatsApp with a plan, timeline and quote.</p>
+    <div class="tags"><span>Arduino</span><span>ESP32</span><span>Raspberry Pi</span><span>STM32</span><span>Cloud &amp; App</span><span>Report + PPT</span></div>
+  </div>
+</header>
+
+<main>
+<form id="f" novalidate>
+  <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+  <section class="card">
+    <h2><span class="n">1</span>Student Details</h2>
+    <div class="grid">
+      <div class="fld"><label class="f" for="name">Full Name <span class="req">*</span></label>
+        <input id="name" name="Name" required autocomplete="name"><div class="err">Please enter your name</div></div>
+      <div class="fld"><label class="f" for="phone">WhatsApp Number <span class="req">*</span></label>
+        <input id="phone" name="WhatsApp" type="tel" required inputmode="tel" pattern="^[+]?[0-9 ]{10,15}$" placeholder="e.g. 9876543210">
+        <div class="err">Enter a valid 10-digit number</div></div>
+      <div class="fld"><label class="f" for="email">Email <span class="req">*</span></label>
+        <input id="email" name="email" type="email" required autocomplete="email"><div class="err">Enter a valid email</div></div>
+      <div class="fld"><label class="f" for="college">College Name <span class="req">*</span></label>
+        <input id="college" name="College" required><div class="err">Please enter your college</div></div>
+      <div class="fld"><label class="f" for="dept">Department <span class="req">*</span></label>
+        <select id="dept" name="Department" required>
+          <option value="">Select</option><option>ECE</option><option>EEE</option><option>CSE</option><option>IT</option>
+          <option>EIE / ICE</option><option>Mechanical</option><option>Mechatronics</option><option>Biomedical</option>
+          <option>AI &amp; DS</option><option>Diploma</option><option>Other</option>
+        </select><div class="err">Select your department</div></div>
+      <div class="fld"><label class="f" for="year">Year / Degree <span class="req">*</span></label>
+        <select id="year" name="Year" required>
+          <option value="">Select</option><option>BE/BTech – Final Year</option><option>BE/BTech – 3rd Year</option>
+          <option>BE/BTech – 2nd Year</option><option>ME/MTech</option><option>Diploma</option><option>BSc/MSc</option><option>Other</option>
+        </select><div class="err">Select your year</div></div>
+      <div class="fld"><label class="f" for="team">Team Size</label>
+        <select id="team" name="Team Size"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5+</option></select></div>
+      <div class="fld"><label class="f" for="city">City</label><input id="city" name="City"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="n">2</span>Project Requirement</h2>
+    <div class="grid">
+      <div class="fld full"><label class="f" for="title">Project Title / Idea <span class="req">*</span></label>
+        <input id="title" name="Project Title" required placeholder="e.g. Smart Agriculture Monitoring using ESP32">
+        <div class="err">Please enter your project title or idea</div></div>
+      <div class="fld full"><label class="f" for="domain">Project Domain <span class="req">*</span></label>
+        <select id="domain" name="Domain" required>
+          <option value="">Select</option><option>IoT Monitoring / Automation</option><option>Smart Agriculture</option>
+          <option>Healthcare / Biomedical</option><option>Home / Industrial Automation</option><option>Vehicle / Safety</option>
+          <option>Robotics</option><option>Energy / Solar / EV</option><option>AI / ML + IoT</option>
+          <option>Security / RFID / Biometrics</option><option>Wireless (LoRa / GSM / BLE)</option><option>Other</option>
+        </select><div class="err">Select a domain</div></div>
+      <div class="fld full"><label class="f" for="desc">Describe Your Requirement <span class="req">*</span></label>
+        <textarea id="desc" name="Requirement" required placeholder="What should the project do? Sensors, outputs, features, anything your guide asked for…"></textarea>
+        <div class="err">Please describe your requirement</div></div>
+      <div class="fld full"><span class="f" style="display:block;font-weight:600;font-size:.9rem;margin-bottom:6px">Preferred Hardware</span>
+        <div class="chips" data-group="Hardware">
+          <label><input type="checkbox" value="Arduino">Arduino</label>
+          <label><input type="checkbox" value="ESP32 / ESP8266">ESP32 / ESP8266</label>
+          <label><input type="checkbox" value="Raspberry Pi">Raspberry Pi</label>
+          <label><input type="checkbox" value="STM32">STM32</label>
+          <label><input type="checkbox" value="PIC / 8051">PIC / 8051</label>
+          <label><input type="checkbox" value="Not sure – suggest">Not sure – suggest</label>
+        </div></div>
+      <div class="fld full"><span class="f" style="display:block;font-weight:600;font-size:.9rem;margin-bottom:6px">Software / Cloud Needed</span>
+        <div class="chips" data-group="Software">
+          <label><input type="checkbox" value="Mobile App">Mobile App</label>
+          <label><input type="checkbox" value="Web Dashboard">Web Dashboard</label>
+          <label><input type="checkbox" value="Cloud (Blynk/ThingSpeak/Firebase)">Cloud (Blynk / ThingSpeak / Firebase)</label>
+          <label><input type="checkbox" value="SMS / GSM Alerts">SMS / GSM Alerts</label>
+          <label><input type="checkbox" value="AI / ML Model">AI / ML Model</label>
+        </div></div>
+      <div class="fld full"><label class="f" for="paper">Abstract / Base Paper Link</label>
+        <input id="paper" name="Abstract Link" type="url" placeholder="Google Drive link (optional)">
+        <div class="hint">Upload to Google Drive, set "Anyone with the link can view" and paste here.</div></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="n">3</span>Deliverables, Timeline &amp; Budget</h2>
+    <div class="grid">
+      <div class="fld full"><span class="f" style="display:block;font-weight:600;font-size:.9rem;margin-bottom:6px">What do you need?</span>
+        <div class="chips" data-group="Deliverables">
+          <label><input type="checkbox" value="Working Prototype" checked>Working Prototype</label>
+          <label><input type="checkbox" value="Source Code">Source Code</label>
+          <label><input type="checkbox" value="Circuit Diagram">Circuit Diagram</label>
+          <label><input type="checkbox" value="Project Report">Project Report</label>
+          <label><input type="checkbox" value="PPT">PPT</label>
+          <label><input type="checkbox" value="Demo Video">Demo Video</label>
+          <label><input type="checkbox" value="Explanation / Training">Explanation / Training</label>
+        </div></div>
+      <div class="fld"><label class="f" for="deadline">Submission Deadline <span class="req">*</span></label>
+        <input id="deadline" name="Deadline" type="date" required><div class="err">Select your deadline</div></div>
+      <div class="fld"><label class="f" for="duration">Expected Duration</label>
+        <select id="duration" name="Duration">
+          <option>Within 1 week (urgent)</option><option>2 weeks</option><option selected>3–4 weeks</option>
+          <option>1–2 months</option><option>Flexible</option>
+        </select></div>
+      <div class="fld"><label class="f" for="budget">Budget Range</label>
+        <select id="budget" name="Budget">
+          <option>Below ₹3,000</option><option>₹3,000 – ₹6,000</option><option selected>₹6,000 – ₹10,000</option>
+          <option>₹10,000 – ₹20,000</option><option>Above ₹20,000</option><option>Need a quote</option>
+        </select></div>
+      <div class="fld"><label class="f" for="source">How did you hear about us?</label>
+        <select id="source" name="Source">
+          <option>Friend / Senior</option><option>Instagram</option><option>WhatsApp Group</option>
+          <option>YouTube</option><option>Google</option><option>Poster / QR</option><option>Other</option>
+        </select></div>
+    </div>
+  </section>
+
+  <button class="btn" type="submit" id="submitBtn">Submit Request</button>
+  <p class="note">Your details are only used to contact you about your project.</p>
+</form>
+
+<section class="card" id="done" aria-live="polite">
+  <div class="ok">✓</div>
+  <h2 style="justify-content:center">Thank you! Request received.</h2>
+  <p id="mailStatus"></p>
+  <a class="btn wa" id="waBtn" href="#" target="_blank" rel="noopener">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+    Chat with us on WhatsApp
+  </a>
+  <p class="note">Optional – your request has already been sent to us.</p>
+</section>
+</main>
+
+<footer>
+  © <span id="yr"></span> RAJU EMBED IOT ·
+  <a href="https://wa.me/918270397471" target="_blank" rel="noopener">WhatsApp +91 82703 97471</a> ·
+  <a href="mailto:raju.g.embedded@gmail.com">raju.g.embedded@gmail.com</a>
+</footer>
+
+<script>
+const BIZ_EMAIL = "raju.g.embedded@gmail.com";
+const BIZ_WHATSAPP = "918270397471";
+// Paste your Google Apps Script Web App URL here (ends with /exec)
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzqa3pouz-8gc3Pc87c2qSgnruVTusLG2zD64o-poXDdGiE7pbXUIe8yk7KgwtUtIkUBA/exec";
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+document.getElementById("deadline").min = new Date().toISOString().split("T")[0];
+
+const form = document.getElementById("f");
+
+function checked(group){
+  return [...form.querySelectorAll('[data-group="'+group+'"] input:checked')].map(i => i.value).join(", ") || "-";
+}
+
+function validate(){
+  let firstBad = null;
+  form.querySelectorAll("[required]").forEach(el => {
+    const fld = el.closest(".fld");
+    const ok = el.checkValidity() && el.value.trim() !== "";
+    fld.classList.toggle("invalid", !ok);
+    if (!ok && !firstBad) firstBad = el;
+  });
+  if (firstBad){ firstBad.focus(); firstBad.scrollIntoView({behavior:"smooth", block:"center"}); }
+  return !firstBad;
+}
+form.addEventListener("input", e => {
+  const fld = e.target.closest(".fld");
+  if (fld && fld.classList.contains("invalid") && e.target.checkValidity()) fld.classList.remove("invalid");
+});
+
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  if (form._honey.value) return;          // spam bot
+  if (!validate()) return;
+
+  const v = id => document.getElementById(id).value.trim();
+  const data = {
+    "Name": v("name"), "WhatsApp": v("phone"), "email": v("email"), "College": v("college"),
+    "Department": v("dept"), "Year": v("year"), "Team Size": v("team"), "City": v("city") || "-",
+    "Project Title": v("title"), "Domain": v("domain"), "Requirement": v("desc"),
+    "Hardware": checked("Hardware"), "Software / Cloud": checked("Software"),
+    "Abstract Link": v("paper") || "-", "Deliverables": checked("Deliverables"),
+    "Deadline": v("deadline"), "Duration": v("duration"), "Budget": v("budget"), "Source": v("source")
+  };
+
+  // Optional chat button (request is already sent automatically)
+  document.getElementById("waBtn").href = "https://wa.me/" + BIZ_WHATSAPP + "?text=" +
+    encodeURIComponent("Hi RAJU EMBED IOT, I just submitted a project request: " + data["Project Title"] + " (" + data.Name + ")");
+
+  // Send to Google Apps Script -> Sheet + Email + WhatsApp (automatic)
+  const btn = document.getElementById("submitBtn");
+  btn.disabled = true; btn.textContent = "Submitting…";
+  const status = document.getElementById("mailStatus");
+  if (SCRIPT_URL.indexOf("PASTE_") === 0) {
+    alert("Setup pending: paste your Google Apps Script Web App URL into SCRIPT_URL in index.html");
+    btn.disabled = false; btn.textContent = "Submit Request";
+    return;
+  }
+  try {
+    await fetch(SCRIPT_URL, {
+      method: "POST", mode: "no-cors",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(data)
+    });
+    status.textContent = "Your request has been sent to RAJU EMBED IOT. We'll contact you on WhatsApp within 24 hours.";
+  } catch (err) {
+    status.textContent = "Network problem – please tap the button below and message us on WhatsApp.";
+  }
+  form.style.display = "none";
+  document.getElementById("done").style.display = "block";
+  window.scrollTo({top: 0, behavior: "smooth"});
+});
+</script>
+</body>
+</html>
